@@ -1,0 +1,54 @@
+body { 
+  font-family: Arial, sans-serif; 
+  margin: 0; 
+  padding: 0; 
+  background-color: #f9f9f9; 
+} 
+
+ 
+header { 
+  background-color: #757a54; 
+  padding: 20px; 
+  text-align: center; 
+  color: white; 
+} 
+main { 
+  display: flex; 
+  justify-content: space-around; 
+  padding: 30px; 
+} 
+.registration-form, .registered-list { 
+  background: white; 
+  padding: 20px; 
+  border-radius: 10px; 
+  width: 40%; 
+  box-shadow: 0 0 10px #ccc; 
+} 
+input { 
+  width: 100%; 
+  padding: 10px; 
+  margin-bottom: 10px; 
+  border-radius: 5px; 
+  border: 1px solid #ccc; 
+} 
+button { 
+  width: 100%; 
+  padding: 10px; 
+  background-color: #757a54; 
+  color: white; 
+  border: none; 
+
+ 
+  border-radius: 5px; 
+  cursor: pointer; 
+} 
+ul { 
+  list-style-type: none; 
+  padding: 0; 
+} 
+li { 
+  background-color: #e8f5e9; 
+  padding: 10px; 
+  margin-bottom: 8px; 
+  border-radius: 5px; 
+}
